@@ -151,7 +151,6 @@ export default class Output extends CircuitElement {
     newDirection(dir) {
         if (dir === this.direction) return
         this.direction = dir
-        this.inp1.refresh()
         if (dir === 'RIGHT' || dir === 'LEFT') {
             this.inp1.leftx = 10 * this.bitWidth
             this.inp1.lefty = 0

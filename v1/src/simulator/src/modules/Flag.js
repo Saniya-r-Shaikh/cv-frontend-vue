@@ -177,7 +177,6 @@ export default class Flag extends CircuitElement {
     newDirection(dir) {
         if (dir === this.direction) return
         this.direction = dir
-        this.inp1.refresh()
         if (dir === 'RIGHT' || dir === 'LEFT') {
             this.inp1.leftx = 50 - this.xSize
         } else if (dir === 'UP') {

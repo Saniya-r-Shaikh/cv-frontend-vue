@@ -154,7 +154,6 @@ export default class ConstantVal extends CircuitElement {
     newDirection(dir) {
         if (dir === this.direction) return
         this.direction = dir
-        this.output1.refresh()
         if (dir === 'RIGHT' || dir === 'LEFT') {
             this.output1.leftx = 10 * this.bitWidth
             this.output1.lefty = 0
